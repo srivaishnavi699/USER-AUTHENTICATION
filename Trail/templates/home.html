@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post List</title>
+</head>
+<body>
+    <h1>My home page</h1>
+    <p>welcome to this page....this is aiml-d section</p>
+    <nav class="nav_bar">
+    <span>
+    <a href="{% url 'post_list' %}">Post List</a>
+    <a href="{% url 'contact' %}">post contact</a>
+    <form action="{% url 'logout' %}" method="post">
+        {% csrf_token %} <!-- CSRF token for security -->
+        <button type="submit">Logout</button>
+    </form>
+    </span>
+    </nav>
+</body>
+</html>

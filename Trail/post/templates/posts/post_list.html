@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>post list</h1>
+    {% for p in posts %}
+    <h2><a href="{% url 'post_Detail' p.slug %}">{{ p.name }}</a></h2>
+    <p>Roll: {{ p.roll }}</p>
+    <p>Email: {{ p.email }}</p>
+   <!-- <p>Slug: {{ p.slug }}</p>
+    <p>Created At: {{ p.created_at }}</p>
+    <p>Updated At: {{ p.updated_at }}</p> -->
+    {% endfor %}
+</body>
+</html>

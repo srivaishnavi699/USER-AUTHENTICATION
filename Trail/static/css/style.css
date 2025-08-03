@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(88, 172, 246);
+    color:rgb(124, 91, 210);
+}
+h1, p {
+    background-color: rgb(11, 10, 11);
+    color:rgb(215, 209, 215);
+}
+.nav_bar {
+    border: solid 2px black;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
